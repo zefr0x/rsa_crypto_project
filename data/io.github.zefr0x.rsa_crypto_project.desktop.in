@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.5
+Type=Application
+Name=rsa_crypto_project
+Comment=
+GenericName=
+Exec=rsa_crypto_project
+SingleMainWindow=true
+Icon=io.github.zefr0x.rsa_crypto_project
+Terminal=false
+Categories=
+Keywords=

@@ -1,0 +1,4 @@
+data/io.github.zefr0x.rsa_crypto_project.desktop.in
+data/io.github.zefr0x.rsa_crypto_project.metainfo.xml.in
+rsa_crypto_project/ui/main.py
+rsa_crypto_project/ui/main_window.py
