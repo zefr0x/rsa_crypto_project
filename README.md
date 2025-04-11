@@ -7,6 +7,8 @@
 
 <div align = center>
 
+![Logo](data/icons/io.github.zefr0x.rsa_crypto_project.svg)
+
 <h1>RSA Crypto Project</h1>
 
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/zefr0x/rsa_crypto_project/main.svg)](https://results.pre-commit.ci/latest/github/zefr0x/rsa_crypto_project/main)
