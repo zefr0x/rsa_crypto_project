@@ -3,7 +3,7 @@
     <metadata_license>CC-BY-SA-4.0</metadata_license>
     <project_license>GPL-3.0-only</project_license>
     <id>io.github.zefr0x.rsa_crypto_project</id>
-    <name>rsa_crypto_project</name>
+    <name>RSA Crypto Project</name>
     <developer id="io.github.zefr0x">
         <name translatable="no">zefr0x</name>
     </developer>

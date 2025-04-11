@@ -38,7 +38,7 @@ class RsaCryptoProjectMainWindow(Adw.ApplicationWindow):
         """Initialize main window."""
         super().__init__(
             application=application,
-            title=_("rsa_crypto_project"),
+            title=_("RSA Crypto Project"),
         )
         self.set_size_request(500, 800)
 
