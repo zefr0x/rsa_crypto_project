@@ -52,182 +52,213 @@ msgstr ""
 msgid "Application Icon"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:71 rsa_crypto_project/ui/rsa_page.py:34
+#: rsa_crypto_project/ui/image_page.py:72 rsa_crypto_project/ui/rsa_page.py:35
 msgid "Key Generation Options"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:82 rsa_crypto_project/ui/rsa_page.py:45
+#: rsa_crypto_project/ui/image_page.py:83 rsa_crypto_project/ui/rsa_page.py:46
 msgid "Cancel"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:87 rsa_crypto_project/ui/rsa_page.py:50
+#: rsa_crypto_project/ui/image_page.py:88 rsa_crypto_project/ui/rsa_page.py:51
 msgid "Generate"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:93
+#: rsa_crypto_project/ui/image_page.py:94
 msgid "Symmetric Key Options"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:103
+#: rsa_crypto_project/ui/image_page.py:104
 msgid "Key Size"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:104
+#: rsa_crypto_project/ui/image_page.py:105
 msgid "Number of Bytes"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:140
-#: rsa_crypto_project/ui/rsa_page.py:113
+#: rsa_crypto_project/ui/image_page.py:141
+#: rsa_crypto_project/ui/rsa_page.py:114
 msgid "Generate New Key"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:148
+#: rsa_crypto_project/ui/image_page.py:149
 msgid "<b>Private Key</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:169
+#: rsa_crypto_project/ui/image_page.py:170
 msgid "Open Image File"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:176
+#: rsa_crypto_project/ui/image_page.py:177
 msgid "<b>Input Image</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:186
+#: rsa_crypto_project/ui/image_page.py:187
 msgid "Encrypt Image"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:190
+#: rsa_crypto_project/ui/image_page.py:191
 msgid "Decrypt Image"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:200
+#: rsa_crypto_project/ui/image_page.py:201
 msgid "Save Image File"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:208
+#: rsa_crypto_project/ui/image_page.py:209
 msgid "<b>Output Image</b>"
 msgstr ""
 
 #: rsa_crypto_project/ui/image_page.py:246
-#: rsa_crypto_project/ui/image_page.py:286
-msgid "Select Input Image"
-msgstr ""
-
-#: rsa_crypto_project/ui/image_page.py:251
-#: rsa_crypto_project/ui/image_page.py:291
-msgid "_Cancel"
+msgid "Private key input contain invalid base64 text."
 msgstr ""
 
 #: rsa_crypto_project/ui/image_page.py:252
+#: rsa_crypto_project/ui/image_page.py:292
+msgid "Select Input Image"
+msgstr ""
+
+#: rsa_crypto_project/ui/image_page.py:257
+#: rsa_crypto_project/ui/image_page.py:297
+msgid "_Cancel"
+msgstr ""
+
+#: rsa_crypto_project/ui/image_page.py:258
 msgid "_Open"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:292
+#: rsa_crypto_project/ui/image_page.py:298
 msgid "_Save"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:305
+#: rsa_crypto_project/ui/image_page.py:311
 msgid "Output has not been determined, there is noting to be saved."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:350
+#: rsa_crypto_project/ui/image_page.py:357
 msgid "Failed to open and display image, key size doesn't match."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:355
+#: rsa_crypto_project/ui/image_page.py:362
 msgid "Corrupted Input"
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:391
+#: rsa_crypto_project/ui/image_page.py:398
 msgid "Output bufer is empty, there is noting to be save."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:409
+#: rsa_crypto_project/ui/image_page.py:418
 msgid "Input buffer is empty, there is noting to be encrypted."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:412
+#: rsa_crypto_project/ui/image_page.py:421
 msgid "Private key is empty, can't encrypt."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:430
+#: rsa_crypto_project/ui/image_page.py:441
 msgid "Input buffer is empty, there is noting to be decrypted."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:433
-#: rsa_crypto_project/ui/rsa_page.py:297
+#: rsa_crypto_project/ui/image_page.py:444
 msgid "Private key is empty, can't decrypt."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:532
+#: rsa_crypto_project/ui/image_page.py:545
 msgid "Failed to decrypt and display image, key size doesn't match."
 msgstr ""
 
-#: rsa_crypto_project/ui/image_page.py:536
+#: rsa_crypto_project/ui/image_page.py:549
 msgid "Corrupted Output"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:56
+#: rsa_crypto_project/ui/rsa_page.py:57
 msgid "RSA Key Options"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:68
+#: rsa_crypto_project/ui/rsa_page.py:69
 msgid "Modulo Size"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:69
+#: rsa_crypto_project/ui/rsa_page.py:70
 msgid "Exponents of 2"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:76
+#: rsa_crypto_project/ui/rsa_page.py:77
 msgid "Public Exponent"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:77
+#: rsa_crypto_project/ui/rsa_page.py:78
 msgid "Must be prime number"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:122
+#: rsa_crypto_project/ui/rsa_page.py:123
 msgid "<b>Modulo</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:134
+#: rsa_crypto_project/ui/rsa_page.py:135
 msgid "<b>Public Exponent</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:147
+#: rsa_crypto_project/ui/rsa_page.py:148
 msgid "<b>Private Exponent</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:166
+#: rsa_crypto_project/ui/rsa_page.py:167
 msgid "<b>Input</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:176
+#: rsa_crypto_project/ui/rsa_page.py:177
 msgid "Encrypt"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:180
+#: rsa_crypto_project/ui/rsa_page.py:181
 msgid "Decrypt"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:188
+#: rsa_crypto_project/ui/rsa_page.py:189
 msgid "<b>Output</b>"
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:272
-msgid "Public key is empty, can't encrypt."
+#: rsa_crypto_project/ui/rsa_page.py:253
+msgid "Public exponent input contain invalid base64 text."
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:288
+#: rsa_crypto_project/ui/rsa_page.py:257
+msgid "Public exponent is empty, can't operate."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:273
+msgid "Private exponent input contain invalid base64 text."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:277
+msgid "Private exponent is empty, can't operate."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:292
+msgid "Modulo input contain invalid base64 text."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:295
+msgid "Modulo is empty, can't operate."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:318
 msgid "Message is longer than modulo, failed to encrypt."
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:314
+#: rsa_crypto_project/ui/rsa_page.py:347
+msgid "Plain text output contain invalid utf-8 bytes."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:351
 msgid "Invalid padding in decrypted message, failed to decrypt."
 msgstr ""
 
-#: rsa_crypto_project/ui/rsa_page.py:353
+#: rsa_crypto_project/ui/rsa_page.py:355
+msgid "Cipher text input contain invalid base64 text."
+msgstr ""
+
+#: rsa_crypto_project/ui/rsa_page.py:394
 msgid "Public exponent is not prime number, failed to generate a key."
 msgstr ""
