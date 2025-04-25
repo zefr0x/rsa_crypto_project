@@ -1,11 +1,9 @@
 """Main file for the GUI."""
 
-import asyncio
 import contextlib
 from collections.abc import Sequence
 
 import gi
-from gi.events import GLibEventLoopPolicy
 
 from rsa_crypto_project.__about__ import APP_ID, APP_NAME
 
@@ -54,6 +52,5 @@ class RsaCryptoProject(Adw.Application):
 
 def main_ui(argv: Sequence[str]) -> int:
     """Launch the UI with arguments."""
-    asyncio.set_event_loop_policy(GLibEventLoopPolicy())
     app = RsaCryptoProject()
     return app.run(list(argv))
