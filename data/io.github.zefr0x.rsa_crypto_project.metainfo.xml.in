@@ -4,6 +4,7 @@
     <project_license>GPL-3.0-only</project_license>
     <id>io.github.zefr0x.rsa_crypto_project</id>
     <name>RSA Crypto Project</name>
+    <name xml:lang="ar">مشروع تعمية آر‌إس‌أي</name>
     <developer id="io.github.zefr0x">
         <name translatable="no">zefr0x</name>
     </developer>
